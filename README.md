@@ -2,6 +2,10 @@
 
 Automação de testes Web em BDD, com cenários em português, Page Objects e uma pequena aplicação de demonstração incluída no próprio projeto — assim, a suíte roda localmente, sem depender de nenhum site externo nem de driver de navegador.
 
+## Sobre este projeto
+
+Ruby com Cucumber e Capybara é a stack de automação Web com que mais trabalhei, inclusive na cobertura das eleições presidenciais de 2022. Gosto de escrever os cenários em português e em BDD porque o time inteiro consegue ler — qualidade não pode ser uma caixa-preta.
+
 ## O que é testado
 
 Fluxo de login de uma aplicação Web fictícia:
