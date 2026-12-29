@@ -1,0 +1,2 @@
+default: --format progress
+relatorio: --format html --out relatorio.html
